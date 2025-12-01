@@ -539,6 +539,57 @@ a:focus-visible {
     background: var(--neutral-light);
 }
 
+/* ============================================
+   8b. NEXT CLEANUP MAP
+   ============================================ */
+
+.next-cleanup-map {
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    margin-bottom: var(--space-3xl);
+    padding: var(--space-lg);
+}
+
+.next-cleanup-map h3 {
+    font-size: var(--fs-xl);
+    color: var(--text-primary);
+    margin-bottom: var(--space-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.next-cleanup-map iframe {
+    display: block;
+    margin-bottom: var(--space-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.map-info {
+    background: var(--eco-green-light);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--eco-green);
+}
+
+.map-info p {
+    margin-bottom: var(--space-sm);
+    color: var(--text-primary);
+    font-size: var(--fs-sm);
+}
+
+.map-info p strong {
+    color: var(--eco-green);
+    font-weight: var(--fw-bold);
+}
+
+.map-info .btn {
+    margin-top: var(--space-md);
+    width: 100%;
+}
+
 .events-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -874,6 +925,18 @@ a:focus-visible {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .next-cleanup-map {
+        padding: var(--space-md);
+    }
+
+    .next-cleanup-map iframe {
+        height: 300px;
+    }
+
+    .map-info .btn {
+        width: 100%;
+    }
+
     .footer-grid {
         grid-template-columns: 1fr;
     }
@@ -977,4 +1040,17 @@ a:focus-visible {
 
 .dark-mode .footer {
     background: var(--dm-bg-primary);
+}
+
+.dark-mode .next-cleanup-map {
+    background: var(--dm-bg-secondary);
+}
+
+.dark-mode .map-info {
+    background: rgba(45, 157, 120, 0.1);
+    border-left-color: var(--eco-green);
+}
+
+.dark-mode .map-info p {
+    color: var(--dm-text-primary);
 }

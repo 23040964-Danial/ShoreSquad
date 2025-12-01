@@ -356,6 +356,19 @@ function initializeEventListeners() {
             logAnalytic('click_get_started');
         });
     }
+    
+    // Next Cleanup Map Notification Button
+    const notifyMapBtn = document.getElementById('notifyMapBtn');
+    if (notifyMapBtn) {
+        notifyMapBtn.addEventListener('click', () => {
+            handleMapNotification();
+        });
+    }
+}
+
+function handleMapNotification() {
+    showNotification('✅ You\'ll be notified when the Pasir Ris cleanup starts!', 'success');
+    logAnalytic('notify_map_cleanup', { location: 'Pasir Ris Beach' });
 }
 
 function handleJoinEvent(eventName) {
